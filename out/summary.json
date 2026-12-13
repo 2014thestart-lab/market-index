@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:14:58+00:00",
+  "generated_at": "2026-12-13T14:33:06+00:00",
   "schema_version": 1,
   "source_note": "LLM token data derived from OpenRouter (openrouter.ai/rankings); GPU prices from the Vast.ai marketplace.",
   "coverage": {
@@ -9,7 +9,7 @@
     "gaps": []
   },
   "token_usage": {
-    "latest": 973054679603201.0,
+    "latest": 973054780079192.0,
     "latest_date": "2026-12-12",
     "n_points": 99,
     "change_pct": {
@@ -20,13 +20,13 @@
     "unit": "tokens/day"
   },
   "token_expenditure": {
-    "latest": 0.818221,
+    "latest": 0.818317,
     "latest_date": "2026-12-12",
     "n_points": 99,
     "change_pct": {
       "dod": -0.18,
       "wow": 3.5,
-      "mom": 0.17
+      "mom": 0.18
     },
     "blended_usd_per_mtok": 0.4245,
     "basis": "usage-weighted blended price, indexed to 1.0 at 2026-09-05"
@@ -35,60 +35,60 @@
     "latest_date": "2026-12-13",
     "classes": {
       "A100 PCIE": {
-        "median_usd_per_gpu_hour": 0.6445,
-        "min_usd_per_gpu_hour": 0.3337,
-        "n_offers": 59
+        "median_usd_per_gpu_hour": 0.6861,
+        "min_usd_per_gpu_hour": 0.327,
+        "n_offers": 43
       },
       "A100 SXM4": {
-        "median_usd_per_gpu_hour": 0.8022,
-        "min_usd_per_gpu_hour": 0.4074,
-        "n_offers": 53
+        "median_usd_per_gpu_hour": 0.8422,
+        "min_usd_per_gpu_hour": 0.4048,
+        "n_offers": 64
       },
       "B200": {
-        "median_usd_per_gpu_hour": 8.7387,
+        "median_usd_per_gpu_hour": 8.127,
         "min_usd_per_gpu_hour": 6.9876,
-        "n_offers": 31
+        "n_offers": 28
       },
       "H100 PCIE": {
-        "median_usd_per_gpu_hour": 2.5344,
+        "median_usd_per_gpu_hour": 2.535,
         "min_usd_per_gpu_hour": 1.8266,
-        "n_offers": 3
+        "n_offers": 6
       },
       "H100 SXM": {
-        "median_usd_per_gpu_hour": 3.3341,
-        "min_usd_per_gpu_hour": 1.7339,
-        "n_offers": 15
+        "median_usd_per_gpu_hour": 3.3348,
+        "min_usd_per_gpu_hour": 1.7356,
+        "n_offers": 23
       }
     },
     "index": {
       "A100": {
-        "latest": 0.96264,
+        "latest": 1.016865,
         "latest_date": "2026-12-13",
         "n_points": 99,
         "change_pct": {
-          "dod": -3.97,
-          "wow": -9.79,
-          "mom": -5.92
+          "dod": 1.44,
+          "wow": -4.71,
+          "mom": -0.62
         }
       },
       "B200": {
-        "latest": 1.164353,
+        "latest": 1.082842,
         "latest_date": "2026-12-13",
         "n_points": 99,
         "change_pct": {
-          "dod": 7.52,
-          "wow": -12.62,
-          "mom": -17.77
+          "dod": -0.01,
+          "wow": -18.73,
+          "mom": -23.53
         }
       },
       "H100": {
-        "latest": 1.160253,
+        "latest": 1.16051,
         "latest_date": "2026-12-13",
         "n_points": 99,
         "change_pct": {
-          "dod": 6.41,
-          "wow": 0.0,
-          "mom": 7.94
+          "dod": 6.44,
+          "wow": 0.03,
+          "mom": 7.96
         }
       }
     }
